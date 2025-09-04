@@ -1,0 +1,684 @@
+/* รีเซ็ตค่าเริ่มต้น */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* เมนูนำทาง */
+nav {
+  background: #ffb84d;
+  padding: 15px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+nav ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  color: white;
+}
+
+/* แต่ละหน้า */
+.page {
+  padding: 40px;
+  text-align: center;
+}
+
+/* รูปโปรไฟล์ (วงกลม) */
+.circle-img {
+  width: 150px;       /* ขนาดพอประมาณ */
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #ffb84d;  /* กรอบรอบรูป */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* กรอบหน้าแรก */
+.home-box {
+  background: #ffb84d;
+  display: block;
+  padding: 30px 40px;
+  margin: 50px auto;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  max-width: 800px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+/* กรอบประวัติส่วนตัว */
+.profile-box {
+  background: #fff3cd; /* เหลืองอ่อน */
+  display: block;
+  padding: 25px 35px;
+  margin: 40px auto;
+  border-radius: 18px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* กล่องข้อมูลอื่น */
+.info-box {
+  background: #ffb84d;
+  display: inline-block;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* แกลเลอรี่ */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.gallery img {
+  width: 250px;          /* ขนาดพอประมาณ */
+  height: 180px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 4px solid #ffb84d;   /* กรอบรอบรูป */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ช่องทางติดต่อ */
+.contact-box {
+  margin-top: 20px;
+  font-size: 20px;
+  text-align: left;
+  display: inline-block;
+}
+.icon {
+  width: 30px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* ฟุตเตอร์ */
+footer {
+  text-align: center;
+  margin-top: 50px;
+}
+.triangle {
+  width: 0;
+  height: 0;
+  margin: auto;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 180px solid orange;
+}
+footer h2 {
+  margin-top: -40px;
+  font-size: 40px;
+  font-weight: bold;
+  color: black;
+  text-shadow: 3px 3px 2px white;
+}
+/* ตั้งค่าเริ่มต้น */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* เมนูนำทาง */
+nav {
+  background: #ffb84d;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* กล่องประวัติส่วนตัว */
+.profile-box {
+  background: #fff3cd; /* สีเหลืองอ่อน */
+  padding: 25px 35px;
+  margin: 40px auto;
+  border-radius: 18px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* รูปโปรไฟล์ (วงกลม) */
+.circle-img {
+  width: 150px;       /* ขนาดพอประมาณ */
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #ffb84d;  /* กรอบรอบรูป */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* กล่องข้อมูลส่วนตัว */
+.info-box {
+  background: #ffb84d;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ---- Media Queries สำหรับการทำ Responsive Design ---- */
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 768px (แท็บเล็ต) */
+@media screen and (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .circle-img {
+      width: 120px;
+      height: 120px;
+  }
+
+  .profile-box {
+      padding: 20px;
+      font-size: 16px;
+      margin: 20px auto;
+      max-width: 90%;
+  }
+
+  .info-box {
+      padding: 15px;
+      font-size: 16px;
+      margin-top: 15px;
+  }
+}
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 480px (มือถือขนาดเล็ก) */
+@media screen and (max-width: 480px) {
+  nav ul {
+      gap: 10px;
+  }
+
+  .circle-img {
+      width: 100px;
+      height: 100px;
+  }
+
+  .profile-box {
+      padding: 15px;
+      font-size: 14px;
+      margin: 10px auto;
+      max-width: 95%;
+  }
+
+  .info-box {
+      padding: 10px;
+      font-size: 14px;
+  }
+}
+/* ตั้งค่าเริ่มต้น */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* เมนูนำทาง */
+nav {
+  background: #ffb84d;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* แกลเลอรี่ */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;          /* ทำให้รูปภาพขยายเต็มพื้นที่ของกริด */
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 4px solid #ffb84d;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ---- Media Queries สำหรับการทำ Responsive Design ---- */
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 768px (แท็บเล็ต) */
+@media screen and (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .gallery {
+      grid-template-columns: repeat(2, 1fr); /* เปลี่ยนเป็น 2 คอลัมน์ */
+  }
+
+  .gallery img {
+      width: 100%;
+  }
+}
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 480px (มือถือขนาดเล็ก) */
+@media screen and (max-width: 480px) {
+  nav ul {
+      gap: 10px;
+  }
+
+  .gallery {
+      grid-template-columns: 1fr; /* เปลี่ยนเป็น 1 คอลัมน์ */
+  }
+
+  .gallery img {
+      width: 100%;
+  }
+}
+/* ตั้งค่าเริ่มต้น */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* เมนูนำทาง */
+nav {
+  background: #ffb84d;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* อาหารที่ชอบ */
+#food {
+  padding: 40px;
+  text-align: center;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 300px;  /* ขนาดเริ่มต้นของภาพ */
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 4px solid #ffb84d;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ---- Media Queries สำหรับการทำ Responsive Design ---- */
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 768px (แท็บเล็ต) */
+@media screen and (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .gallery {
+      justify-content: space-evenly;
+  }
+
+  .gallery img {
+      width: 220px; /* ลดขนาดของภาพบนแท็บเล็ต */
+  }
+}
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 480px (มือถือขนาดเล็ก) */
+@media screen and (max-width: 480px) {
+  nav ul {
+      gap: 10px;
+  }
+
+  .gallery img {
+      width: 180px;  /* ลดขนาดของภาพบนมือถือ */
+  }
+}
+/* ตั้งค่าเริ่มต้น */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* เมนูนำทาง */
+nav {
+  background-color: #ffb84d;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* เพิ่มช่องว่างระหว่างเมนู */
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* ---- Media Queries สำหรับการทำ Responsive Design ---- */
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 768px (แท็บเล็ต) */
+@media screen and (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px; /* ลดช่องว่างระหว่างเมนูเมื่อเป็นแนวตั้ง */
+  }
+
+  nav ul li a {
+      font-size: 16px; /* ลดขนาดฟอนต์เมื่อหน้าจอเล็ก */
+  }
+}
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 480px (มือถือ) */
+@media screen and (max-width: 480px) {
+  nav ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+  }
+
+  nav ul li a {
+      font-size: 14px; /* ลดขนาดฟอนต์เพิ่มเติมบนมือถือ */
+  }
+}
+/* ตั้งค่าเริ่มต้น */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* เมนูนำทาง */
+nav {
+  background-color: #ffb84d;
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* กล่องหน้าแรก */
+.home-box {
+  background: #ffb84d;
+  display: block;
+  padding: 30px 40px;
+  margin: 50px auto;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  max-width: 800px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* รูปโปรไฟล์ (วงกลม) */
+.circle-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid #ffb84d;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ---- Media Queries สำหรับการทำ Responsive Design ---- */
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 768px (แท็บเล็ต) */
+@media screen and (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px; /* ลดช่องว่างระหว่างเมนู */
+  }
+
+  nav ul li a {
+      font-size: 16px; /* ลดขนาดฟอนต์เมื่อหน้าจอเล็ก */
+  }
+
+  .home-box {
+      padding: 25px 30px;
+  }
+
+  .circle-img {
+      width: 120px;  /* ลดขนาดรูปโปรไฟล์ */
+      height: 120px;
+  }
+
+  .home-box h1 {
+      font-size: 20px; /* ลดขนาดฟอนต์ */
+  }
+}
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 480px (มือถือ) */
+@media screen and (max-width: 480px) {
+  nav ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+  }
+
+  nav ul li a {
+      font-size: 14px; /* ลดขนาดฟอนต์เพิ่มเติมบนมือถือ */
+  }
+
+  .home-box {
+      padding: 20px 25px;
+  }
+
+  .circle-img {
+      width: 100px;  /* ลดขนาดรูปโปรไฟล์ */
+      height: 100px;
+  }
+
+  .home-box h1 {
+      font-size: 18px; /* ลดขนาดฟอนต์ */
+  }
+}
+/* ฟุตเตอร์ */
+footer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+footer .triangle {
+  width: 0;
+  height: 0;
+  margin: auto;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 180px solid orange;
+}
+
+footer h2 {
+  margin-top: -40px;
+  font-size: 40px;
+  font-weight: bold;
+  color: black;
+  text-shadow: 3px 3px 2px white;
+}
+
+footer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+footer .link {
+  font-size: 35px;
+  font-weight: bold;
+  color: #ffb84d;  /* สีทอง */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer .link:hover {
+  color: orange;  /* สีเปลี่ยนเมื่อ hover */
+}
+
+/* ---- Media Queries สำหรับ Responsive Design ---- */
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 768px (แท็บเล็ต) */
+@media screen and (max-width: 768px) {
+  footer h2 {
+    font-size: 30px;  /* ลดขนาดฟอนต์ */
+  }
+
+  footer .triangle {
+    border-bottom: 140px solid orange;  /* ลดขนาดของสามเหลี่ยม */
+  }
+
+  footer .link {
+    font-size: 28px;  /* ลดขนาดของลิงก์ */
+  }
+}
+
+/* สำหรับหน้าจอที่มีขนาดไม่เกิน 480px (มือถือ) */
+@media screen and (max-width: 480px) {
+  footer h2 {
+    font-size: 24px;  /* ลดขนาดฟอนต์ */
+  }
+
+  footer .triangle {
+    border-bottom: 100px solid orange;  /* ลดขนาดของสามเหลี่ยม */
+  }
+
+  footer .link {
+    font-size: 22px;  /* ลดขนาดของลิงก์ */
+  }
+}
